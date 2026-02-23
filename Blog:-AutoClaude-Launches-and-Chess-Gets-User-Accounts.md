@@ -1,4 +1,4 @@
-[[Home]] · [[Development-Blog]] · Blog: 2026-02-23
+[[Home]] · AutoClaude Launches & Chess Gets User Accounts
 
 # Week of Feb 16-23: AutoClaude Launches & Chess Gets User Accounts
 
