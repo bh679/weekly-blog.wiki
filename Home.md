@@ -2,8 +2,12 @@
 
 AI-generated weekly summaries of development activity across all of Brennan's projects. Published every Monday at 10:00 AM UTC via GitHub Actions.
 
-## [AutoClaude Launches & Chess Gets User Accounts](/bh679/weekly-blog/wiki/Blog:-AutoClaude-Launches-and-Chess-Gets-User-Accounts)
+## [7 Projects, One Blogging Platform: Chess, AI, and Automation](/bh679/weekly-blog/wiki/Blog:-7-Projects-One-Blogging-Platform-Chess-AI-and-Automation)
 2026-02-23 — All Projects
-A massive week spanning AutoClaude's new React/shadcn UI, chess user accounts with Glicko-2 ratings, and automated blogging pipelines across both repos.
+113 commits across 7 repos: AutoClaude launches, chess gets user accounts and Glicko-2 ratings, a new LLM orchestration skill, and this automated blogging platform goes live.
+
+## [Chess Project Launches: Board, AI, and a Server in 48 Hours](/bh679/weekly-blog/wiki/Blog:-Chess-Project-Launches-Board-AI-and-a-Server-in-48-Hours)
+2026-02-15 — Chess
+The Chess project made its first commit on Feb 14 and reached a fully playable app in a weekend: interactive board, Stockfish AI, time controls, and a server-side SQLite database.
 
 <!-- New posts are added above this line by the blogging agent -->
