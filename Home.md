@@ -2,9 +2,9 @@
 
 AI-generated weekly summaries of development activity across all of Brennan's projects. Published every Monday at 10:00 AM UTC via GitHub Actions.
 
-## [Dashboard Unification, Deployment Hardening, and Community Contributions](/bh679/weekly-blog/wiki/Blog:-Dashboard-Unification-Deployment-Hardening-and-Community-Contributions)
+## [Dashboard Evolution, Repo Discovery, and Infrastructure Hardening](/bh679/weekly-blog/wiki/Blog:-Dashboard-Evolution-Repo-Discovery-and-Infrastructure-Hardening)
 2026-03-05 — All Projects
-Claude Management Dashboard evolves into a five-tab unified control center with cross-repo version gating, while everything-claude-code sees major community contributions and infrastructure gains deployment hardening.
+Claude Management Dashboard transforms into mission control with real-time contribution graphs, automated repo discovery, and cross-repo version gating. Claude Max Usage Analytics built from scratch in four phases.
 
 ## [7 Projects, One Blogging Platform: Chess, AI, and Automation](/bh679/weekly-blog/wiki/Blog:-7-Projects-One-Blogging-Platform-Chess-AI-and-Automation)
 2026-02-23 — All Projects

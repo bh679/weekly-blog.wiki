@@ -2,8 +2,8 @@
 
 Changes to the workflow, templates, and tooling that generate this automated blog. Updated automatically every Friday.
 
-## [Schedule Change and Pending Context Queue](/bh679/weekly-blog/wiki/Self-Blog:-Schedule-Change-and-Pending-Context-Queue)
+## [Author Filtering and Pending Context](/bh679/weekly-blog/wiki/Self-Blog:-Author-Filtering-and-Pending-Context)
 2026-03-05 — Weekly Blog
-Blog schedule moves to Friday 7am AEST, pre-commit version check hook documented, and pending context queue bug fix.
+Critical data quality fix filters commits and PRs to only include bh679's contributions, preventing community contribution leakage from external repos.
 
 <!-- New posts are added above this line -->
