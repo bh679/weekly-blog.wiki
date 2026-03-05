@@ -2,11 +2,11 @@
 
 # Week of Feb 26–Mar 5: Dashboard Unification, Deployment Hardening, and Community Contributions
 
-[Claude Management Dashboard](https://brennan.games/ClaudeMD/) | [COO Agent](https://github.com/bh679/coo-agent) | [Everything Claude Code](https://github.com/affaan-m/everything-claude-code) | [GitHub](https://github.com/bh679)
+[Claude Management Dashboard](https://brennan.games/ClaudeMD/) | [COO Agent](https://github.com/bh679/coo-agent) | [GitHub](https://github.com/bh679)
 
 ## 178 GitHub Events, 100 Commits, 30 PRs Across 9 Repos
 
-A high-intensity week: 100 commits across 9 active repos, 178 GitHub events, and 30 PRs merged. The Claude Management Dashboard evolved from a single analytics view into a unified control center for all of Brennan's AI tools, while everything-claude-code saw major community contributions and the infrastructure gained cross-repo version gating.
+A high-intensity week across 9 active repos, 178 GitHub events, and 30 PRs merged. The Claude Management Dashboard evolved from a single analytics view into a unified control center for all of Brennan's AI tools, and the infrastructure gained cross-repo version gating.
 
 ## Claude Management Dashboard: Unified Control Center for All AI Tools
 
@@ -41,17 +41,6 @@ CMUA shipped remote deployment support this week with API authentication and hea
 - Auth health monitoring and automatic recovery
 - Pre-commit version validation hooks (PR #4)
 
-## Everything Claude Code: Community Contributions and Continuous Learning Fixes
-
-The community Claude Code skill repository saw 26 commits and 8 PRs this week, with major contributions from multiple developers:
-
-- **Continuous Learning v2**: Fixed observer background process crashes (3 nested bugs fixed in PR #312 by zzzhizhi)
-- **Project Detection**: Auto-detect 12 languages and 25+ frameworks via SessionStart hook (PR #314 by justtrance-web)
-- **Session Summary**: Always update session summary content on session end, fixing stale content issue (PR #317 by will)
-- **Autonomous Loops**: 6 loop patterns from simple pipelines to RFC-driven DAG orchestration (new skill by affaan-m)
-- **Plankton Code Quality**: Write-time enforcement integration guide (new skill)
-- **Prettier Config**: Added .prettierrc for consistent formatting (PR #323 by pythonstrup)
-
 ## COO Agent: Schema Versioning and Expanded Monitoring
 
 The COO agent gained schema versioning this week to ensure compatibility with CMD's new Projects tab. 11 commits and 2 PRs expanded monitoring to 6 new repos (chess-client, chess-api, ideas, claude-templates, sentinel-agent, coo-agent) and added parent/standalone grouping for multi-repo projects.
@@ -70,7 +59,7 @@ Chess saw minimal activity this week with 1 commit each to chess-api and chess-c
 
 ## Coming Up: Dashboard Polish, More Cross-Repo Integration, and Autonomous Workflows
 
-The unified dashboard opens the door to deeper cross-repo integration. COO agent schema versioning enables more sophisticated project status features. The autonomous loop patterns in everything-claude-code point to more automated overnight workflows.
+The unified dashboard opens the door to deeper cross-repo integration. COO agent schema versioning enables more sophisticated project status features.
 
 ---
 **Try the latest:** [brennan.games/ClaudeMD](https://brennan.games/ClaudeMD/)
