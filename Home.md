@@ -14,6 +14,10 @@ Claude Management Dashboard transforms into mission control with real-time contr
 2026-02-15 — Chess
 The Chess project made its first commit on Feb 14 and reached a fully playable app in a weekend: interactive board, Stockfish AI, time controls, and a server-side SQLite database.
 
+## [Dungeon Train: Death Gets a Story, and the Train Learns Some Manners](/bh679/weekly-blog/wiki/Blog:-Dungeon-Train-Death-Gets-a-Story-and-the-Train-Learns-Some-Manners)
+2026-06-20 — Dungeon Train
+40 releases in a week: the death screen becomes a six-page run retrospective with ride-photo backdrops, a wave of new advancements that follow you across worlds, a cinematic intro, gentler onboarding, and a default-on modpack overhaul.
+
 <!-- New posts are added above this line by the blogging agent -->
 
 ---
