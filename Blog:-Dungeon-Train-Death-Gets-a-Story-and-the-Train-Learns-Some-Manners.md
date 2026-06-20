@@ -2,7 +2,7 @@
 
 # Dungeon Train: Death Gets a Story, and the Train Learns Some Manners
 
-[Dungeon Train](https://modrinth.com/mod/dungeon-train) · [GitHub](https://github.com/bh679/dungeon-train-mc) · on Modrinth & CurseForge
+[Modrinth](https://modrinth.com/mod/dungeon-train) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dungeon-train) · [CurseForge Modpack](https://www.curseforge.com/minecraft/modpacks/dungeon-train) · [GitHub](https://github.com/bh679/dungeon-train-mc)
 
 [![Watch the new Dungeon Train trailer](https://img.youtube.com/vi/_-YP7r6wNO8/maxresdefault.jpg)](https://www.youtube.com/watch?v=_-YP7r6wNO8)
 
@@ -38,6 +38,14 @@ New runs open on a cinematic spawn-on-train intro, replayable any time with `/du
 ## The Train Eases You In
 First runs are gentler now: a three-stage onboarding ramps you from no-mobs → slimes → normal, and the first level delays difficulty with easier mobs and starter loot. Spawning got fixed too — players now land *on* the front deck instead of falling through it, and stay put through the spawn-storm.
 
+## PlayerMobs Get Personal
+The bundled **Interactive PlayerMobs** mod had its own big week (0.41 → 0.44):
+
+- Reincarnated "Echo of <name>" mobs now wear the **real skin** of the player they came from — captured at the moment of death, friend-echoes included
+- A PlayerMob that comes to love you **abandons its route and travels to your carriage**, following you down the train — leaping carriage gaps and opening doors — and stays aboard if you step off
+- **30 new real-player skins** (Dream SMP, MCC players, Minecraft YouTubers) bring the pool to 68, and recognizable skins now appear ~40% of the time
+- A new reincarnation seam lets echoes embody past lives synced from elsewhere (e.g. Discord) and lean toward more recent deaths
+
 ## More to Find: Carriages, Books & Loot
 - New shop carriages — toolsmith and leatherworker — with rebalanced loot
 - Features content: houses, trees, cherry blossoms, a broken-roof part, arch tapers between pillars
@@ -56,5 +64,5 @@ The Discord integration grew a relay-backed central feed with two-way developer 
 - Opt-in: Mouse Tweaks, Jade, Distant Horizons, Tectonic
 
 ---
-**Try the latest:** [Dungeon Train on Modrinth](https://modrinth.com/mod/dungeon-train) or CurseForge.
+**Try the latest:** [Modrinth](https://modrinth.com/mod/dungeon-train) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dungeon-train) — or grab the all-in-one [CurseForge modpack](https://www.curseforge.com/minecraft/modpacks/dungeon-train).
 Share this with **Minecraft modpack players and roguelike fans** who want a run worth remembering.
