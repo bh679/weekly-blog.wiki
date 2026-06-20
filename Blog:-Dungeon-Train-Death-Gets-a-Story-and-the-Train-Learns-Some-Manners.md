@@ -42,9 +42,9 @@ First runs are gentler now: a three-stage onboarding ramps you from no-mobs → 
 The bundled **Interactive PlayerMobs** mod had its own big week (0.41 → 0.44):
 
 - Reincarnated "Echo of <name>" mobs now wear the **real skin** of the player they came from — captured at the moment of death, friend-echoes included
+- Those past lives are **cross-world and global**: your own echoes follow you between worlds, and you can run into echoes of **other real players** drawn from across the community
 - A PlayerMob that comes to love you **abandons its route and travels to your carriage**, following you down the train — leaping carriage gaps and opening doors — and stays aboard if you step off
 - **30 new real-player skins** (Dream SMP, MCC players, Minecraft YouTubers) bring the pool to 68, and recognizable skins now appear ~40% of the time
-- A new reincarnation seam lets echoes embody past lives synced from elsewhere (e.g. Discord) and lean toward more recent deaths
 
 ## More to Find: Carriages, Books & Loot
 - New shop carriages — toolsmith and leatherworker — with rebalanced loot
