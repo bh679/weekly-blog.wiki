@@ -49,7 +49,7 @@ The bundled **Interactive PlayerMobs** mod had its own big week (0.41 → 0.44):
 ## More to Find: Carriages, Books & Loot
 - New shop carriages — toolsmith and leatherworker — with rebalanced loot
 - Features content: houses, trees, cherry blossoms, a broken-roof part, arch tapers between pillars
-- Narrative books: "All the Creator Asks", echo lore books, an adventurer's field-notes passenger
+- **23 new lore-book entries** — a brand-new "All the Creator Asks", more "Quiet Rules of the Train", echo lore, and a new adventurer's field-notes passenger
 - Lecterns stopped repeating the same story and now drop their book when broken
 - Escalating loot: uncraftable arrows and effectless potions gain a growing effect deeper into the run
 
